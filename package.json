@@ -1,0 +1,17 @@
+{
+  "name": "kufar-bot",
+  "version": "1.0.0",
+  "description": "Kufar.by parser — Telegram notifications",
+  "main": "kufar_bot.js",
+  "scripts": {
+    "start": "node kufar_bot.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "node-fetch": "^3.3.2",
+    "node-schedule": "^2.1.1"
+  }
+}
